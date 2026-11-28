@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Trendora</title>
+
+    <link rel="stylesheet" href="trendora.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">TRENDORA.</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#shop">Shop</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="checkout-section">
+
+        <h2>CHECKOUT</h2>
+        <div class="order-summary">
+    <h3>ORDER SUMMARY</h3>
+
+    <div id="checkout-items"></div>
+
+    <h3>Total: $<span id="checkout-total">0.00</span></h3>
+</div>
+
+        <form id="checkout-form">
+
+            <h3>Customer Information</h3>
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="tel" placeholder="Phone Number" required>
+
+            <h3>Shipping Address</h3>
+
+            <input type="text" placeholder="Full Address" required>
+
+            <input type="text" placeholder="City" required>
+
+            <h3>Payment Method</h3>
+
+            <label>
+                <input type="radio" name="payment" value="Cash on Delivery" required>
+                Cash on Delivery
+            </label>
+
+            <label>
+                <input type="radio" name="payment" value="Card">
+                Credit / Debit Card (Demo)
+            </label>
+
+            <button type="submit">PLACE ORDER</button>
+
+        </form>
+
+    </section>
+
+    <script src="checkout.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trendora</title>
+    <link rel="stylesheet" href="trendora.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+<header>
+<nav>
+<div class="logo">
+    TRENDORA.
+</div>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#shop">Shop</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<div class="cart">
+    <a href="cart.html">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span id="cart-count">0</span>
+    </a>
+</div>
+
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1> STYLE THAT SPEAK.</h1>
+
+<P>
+    Discover your style.
+    Wear your confidence.
+</P>
+<a href="#shop" class="shop-btn">SHOP NOW</a>
+</div>
+</section>
+
+<section class="shop" id="shop">
+
+    <h2>OUR COLLECTION</h2>
+    <p class="shop-description">
+        Discover the latest trends.
+    </p>
+
+    <div class="products-container">
+
+        <div class="product-card">
+            <img src="images/product1.jpg" alt="Leather Jacket">
+            <h3>Leather Jacket</h3>
+            <p>$25.00</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/product2.jpg" alt="Classic Hoodie">
+            <h3>Classic Hoodie</h3>
+            <p>$40.00</p>
+           <button class="add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/product3.jpg" alt="Blover">
+            <h3>Blover</h3>
+            <p>$55.00</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+        <div class="products-container">
+
+        <div class="product-card">
+            <img src="images/product4.jpg" alt="Oversized Sweat-Pant">
+            <h3>Oversized Sweat-Pant</h3>
+            <p>$25.00</p>
+            <button class="add-to-cart">Add to Cart</button>
+        </div>
+    </div>
+
+
+</section>
+<section class="cart-section" id="cart">
+
+    <h2>YOUR SHOPPING CART</h2>
+
+    <div id="cart-items">
+        <!-- Products will appear here -->
+    </div>
+
+    <h3>Total: $<span id="total-price">0</span></h3>
+
+</section>
+    <script src="trendora.js"></script>
+</body>
+</html>
